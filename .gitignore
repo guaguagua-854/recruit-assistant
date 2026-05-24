@@ -1,0 +1,53 @@
+# ===== 敏感配置（绝对不能上传）=====
+backend/.env
+backend/.env.local
+backend/.env.production
+
+# ===== Python / Django =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Django
+backend/db.sqlite3
+backend/db.sqlite3-journal
+backend/media/
+backend/staticfiles/
+backend/static_collected/
+
+# ===== Node.js / Vue =====
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== 测试覆盖率 =====
+.coverage
+htmlcov/
+.pytest_cache/
